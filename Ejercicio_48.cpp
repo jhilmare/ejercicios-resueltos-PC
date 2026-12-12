@@ -2,16 +2,16 @@
 using namespace std;
 
 void invertir(char cad[], int i){
-    if (cad[i] != '\0'){
+    if (cad[i] == '\0'){
         return;
     }
     invertir(cad, i+1);
-    cout<<cad[i];
+    cout << cad[i];
 }
 
 int main (){
     char cadena[100];
-    cin>>cadena;
+    cin >> cadena;
 
     invertir(cadena, 0);
     return 0;
